@@ -1,19 +1,19 @@
 {
-    "version": "1.3.1",
+    "version": "1.4.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/xver-cloud/xverctl/releases/download/v1.3.1/xverctl_1.3.1_windows_amd64.zip",
+            "url": "https://github.com/xver-cloud/xverctl/releases/download/v1.4.0/xverctl_1.4.0_windows_amd64.zip",
             "bin": [
                 "xverctl.exe"
             ],
-            "hash": "b92bb7948099431b1488b67072c1008283c03cb6825e3c44c9a4243fac975672"
+            "hash": "2983afb9799c9632f37a88fb3542854d66ccb2b2c56dd16406799ca9efa7c99a"
         },
         "arm64": {
-            "url": "https://github.com/xver-cloud/xverctl/releases/download/v1.3.1/xverctl_1.3.1_windows_arm64.zip",
+            "url": "https://github.com/xver-cloud/xverctl/releases/download/v1.4.0/xverctl_1.4.0_windows_arm64.zip",
             "bin": [
                 "xverctl.exe"
             ],
-            "hash": "29fac516a061d90865675a4894128b58c9074f630b7708b81d2f9d25ba3861c0"
+            "hash": "b62e1b2af1155d937f768547687276710b37f692e8bc601ca47bc51c287fa4d3"
         }
     },
     "homepage": "https://xver.cloud",
